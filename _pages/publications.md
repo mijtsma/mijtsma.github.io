@@ -27,7 +27,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 
 \[J1\] Pritchett, A. R., Bhattacharyya, R. P., & **IJtsma, M.** (2016). Computational Assessment of Authority and Responsibility in Air Traffic Concepts of Operation. *Journal of Air Transportation, 24*(3), 93-101. [`pdf`](https://doi.org/10.2514/1.D0024)
 
-# Manuscripts in Review / Preprints
+# Preprints / Manuscripts in Review
 
 \[J11\] **IJtsma, M.** & Hargis, S. (In Review). A Graph-Based Conceptual Modeling Framework to Design for Human–Robot Coordination. *Submitted to IEEE Transactions on Human-Machine Systems*. [`preprint`](https://doi.org/10.48550/arXiv.2512.15282)
 

@@ -26,6 +26,13 @@ I also serve as an Associate Editor for the *Journal of Cognitive Engineering an
 
 News
 ======
+* December 2026: Abigail Post successfully defended her PhD dissertation.
+* December 2026: Jennifer Winner successfully defended her PhD dissertation.
+* November 2026: I gave a lunch lecture at TNO in the Netherlands
+* October 2026: Sal Hargis presented a demo of the Joint Strategies Analysis at HFES
+* August 2026: New article out in AI Magazine! [`pdf`](https://doi.org/10.1002/aaai.70085)
+* August 2026: Connor and Sal both passed their PhD candidacy exams
+* July 2027: New article out on the What's Next Diagram! [`pdf`](https://doi.org/10.1007/s10111-026-00889-y)
 * June 2026: I have officially been promoted to Associate Professor with tenure!
 * June 2026: Abigail Post presented our work at the Naturalistic Decision Making conference.
 * May 2026: I presented our work with Applied Decision Science at the AIAA ASCEND conference in Washington DC.

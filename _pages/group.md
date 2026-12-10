@@ -7,7 +7,7 @@ author_profile: true
 
 Our group is part of the Cognitive Systems Engineering Lab. Check out [CSEL's website](https://csel.engineering.osu.edu) for more information about our ongoing work.
 
-If you're interested in joining our research group, please see [this note](#join-our-group).
+If you are interested in joining our research group, please see [this note](#join-our-group).
 
 # Current Graduate Students
 - Abigail Post, Ph.D. Candidate
@@ -41,6 +41,6 @@ If you're interested in joining our research group, please see [this note](#join
 
 --- -->
 
-**Prospective graduate students**: We are always looking for motivated Ph.D. students to join our research group. If you are interested, please apply directly to the [graduate program in Integrated Systems Engineering](https://ise.osu.edu/degrees/graduate-program) and mention my name in your application. If you would like to send me an email, please include your CV and a brief description of your research experience and interests. I apologize in advance as I am unable to respond to all emails.
+**Prospective graduate students**: We are always looking for motivated Ph.D. students to join our research group. If you are interested, **please apply directly to the [graduate program in Integrated Systems Engineering](https://ise.osu.edu/degrees/graduate-program) and mention my name in your application**. If you would like to send me an email, please include your CV and a brief description of your research experience and interests. Because of the high volume of emails expressing interest, I am unable to respond to all.
 
 **Undergraduate students at OSU**: If you are interested in our group’s research, please send me an email with your CV and a brief description of any past research/project experiences.
