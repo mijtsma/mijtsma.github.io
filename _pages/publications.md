@@ -7,6 +7,8 @@ author_profile: true
 You can also find my articles on <u><a href="https://scholar.google.com/citations?user=CepXXxYAAAAJ&hl=en">my Google Scholar profile</a>.</u>
 
 # Journal Articles
+\[J11\] Kannally, C. & **IJtsma, M.** (In Press). Locally Adaptive, Globally Maladaptive: Exploring Sensemaking Dynamics in Distributed Work Using Work Models that Compute. *Journal of Cognitive Engineering and Decision Making*.
+
 \[J10\] **IJtsma, M.** & Hargis, S. (2026). Envisioning the Work of Reconfiguring: A Modeling Perspective for Designing Adaptive Human-Agent Systems. *AI Magazine, 47*(3). [`pdf`](https://doi.org/10.1002/aaai.70085)
 
 \[J9\] Post, A., Nijveldt, R., Woods, D., & **IJtsma, M.** (2026). Determining What's Next: Visual Analytics for Evaluating Human-Automation Coordination. *Cognition, Technology & Work, 68*(1). [`pdf`](https://doi.org/10.1007/s10111-026-00889-y)
@@ -29,11 +31,9 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 
 # Preprints / Manuscripts in Review
 
-\[J11\] **IJtsma, M.** & Hargis, S. (In Review). A Graph-Based Conceptual Modeling Framework to Design for Human–Robot Coordination. *Submitted to IEEE Transactions on Human-Machine Systems*. [`preprint`](https://doi.org/10.48550/arXiv.2512.15282)
+\[J12\] **IJtsma, M.** & Hargis, S. (In Review). A Graph-Based Conceptual Modeling Framework to Design for Human–Robot Coordination. *Submitted to IEEE Transactions on Human-Machine Systems*. [`preprint`](https://doi.org/10.48550/arXiv.2512.15282)
 
 <!-- \[J10\] **IJtsma, M.**, Keller, J., Albert, K., & McSherry, L. (In Review). Investigating How Robotic Cooperative Competencies Relate to Strategy Selection in Human-Robot Joint Activity. *International Journal of Social Robotics.* -->
-
-\[J12\] Kannally, C. & **IJtsma, M.** (In Review). Locally Adaptive, Globally Maladaptive: Exploring Sensemaking Dynamics in Distributed Work Using Work Models that Compute. *Submitted toJournal of Cognitive Engineering and Decision Making*.
 
 \[J13\] Paladugu, A., Fernandes, A., & **IJtsma, M.** (In Review). Synchronizing Multi-Threaded Activity under Pressure: A Simulation Study of Contingency Response in Envisioned Air Traffic Management Operations. *Submitted to Cognition, Technology and Work*. [`preprint`](https://doi.org/10.21203/rs.3.rs-9839654/v1)
 
